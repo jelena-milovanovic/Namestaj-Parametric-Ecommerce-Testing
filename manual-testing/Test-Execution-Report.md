@@ -99,3 +99,13 @@ The original discovery and resolution dates were not recorded.
 All 80 manual test cases were reported as passed in the tested
 environments. No blocking issues were reported within the executed
 scope. Final order submission and payment processing remain untested.
+
+## Traceability and Documentation Revision
+
+[Case catalogue](Test-Cases.md) · [Detailed execution record](executions/2026-12-01.md) · [Historical defect](../bug-reports/BUG-001-Currency-Conversion.md)
+
+The original checklist was subsequently expanded into detailed procedures. This is not a second execution, and supplemental example inputs do not establish which exact values were used during the original run. Statuses preserve the tester's confirmation. No per-case evidence files or original currency calculation logs were supplied.
+
+## Follow-up Review Item
+
+A separate review of search-retrieved English homepage content suggested untranslated Serbian labels and a manufacturer paragraph. That content may be cached and has not been confirmed in a current browser session. Treat it as a candidate for follow-up under TC-041/TC-044, not as a confirmed new defect or an amendment to the historical results.

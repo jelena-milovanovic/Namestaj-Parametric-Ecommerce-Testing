@@ -32,7 +32,10 @@ This repository documents the manual testing of the website.
 
 | Document | Contents |
 |---|---|
-| [Manual test cases](manual-testing/Test-Cases.md) | 80 cases with IDs, priorities, steps, expected results, and recorded statuses |
+| [Manual test cases](manual-testing/Test-Cases.md) | 80 detailed cases in nine functional areas |
+| [Test approach](manual-testing/Test-Plan.md) | Scope, risk priorities, execution rules, and limitations |
+| [Execution records](manual-testing/executions/2026-12-01.md) | Dated per-case outcomes, environments, and evidence availability |
+| [Historical currency defect](bug-reports/BUG-001-Currency-Conversion.md) | Retrospective report of the resolved conversion issue |
 | [Test execution report](manual-testing/Test-Execution-Report.md) | Test environments, execution results, coverage, and limitations |
 
 ## Testing Scope
